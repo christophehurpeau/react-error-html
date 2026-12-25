@@ -36,6 +36,7 @@
   "scripts": {
     "build": "pnpm run clean:build && rollup --config rollup.config.mjs && pnpm run build:definitions",
     "build:definitions": "tsrs -p tsconfig.json",
+    "clean": "pnpm run clean:build",
     "clean:build": "pob-esbuild-clean-out dist",
     "format": "oxfmt",
     "format:check": "oxfmt --check .",
@@ -48,7 +49,8 @@
     "test:coverage:generate": "mkdir -p generated-docs && TZ=UTC node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=generated-docs/coverage.lcov --test-coverage-include=\"src/**/*.ts\" 'src/**/*.test.ts'",
     "test:watch": "TZ=UTC node --test 'src/**/*.test.ts'",
     "tsc": "tsrs && tsrs -p tsconfig.tools.json",
-    "tsc:go": "tsc && tsc -p tsconfig.tools.json"
+    "tsc:go": "tsc && tsc -p tsconfig.tools.json",
+    "watch": "pnpm run clean:build && rollup --config rollup.config.mjs --watch"
   },
   "dependencies": {
     "error-html": "^0.3.0"
@@ -57,7 +59,7 @@
     "@pob/eslint-config": "69.0.0",
     "@pob/eslint-config-typescript-react": "70.0.0",
     "@pob/rollup-esbuild": "13.0.0",
-    "@pob/root": "30.0.0",
+    "@pob/root": "30.1.0",
     "@types/react": "16.14.70",
     "@typescript/native": "npm:typescript@7.1.2",
     "eslint": "10.17.0",
@@ -75,11 +77,7 @@
   },
   "browserslist": {
     "production": [
-      "defaults",
-      "> 0.2%",
-      "not ie < 12",
-      "not safari < 10",
-      "not ios_saf < 10"
+      "defaults"
     ]
   },
   "devEngines": {
