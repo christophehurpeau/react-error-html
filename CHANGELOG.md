@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.4.0](https://github.com/christophehurpeau/react-error-html/compare/v0.3.0...v0.4.0) (2026-12-25)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** update @pob/root to 30.0.0 ([#10](https://github.com/christophehurpeau/react-error-html/issues/10))
+
+### Bug Fixes
+
+* **deps:** update cross-spawn to 7.1.2 and minimatch to 11.0.10 ([#8](https://github.com/christophehurpeau/react-error-html/issues/8))
+
+### Miscellaneous Chores
+
+* **deps:** update @pob/root to 30.0.0 ([#10](https://github.com/christophehurpeau/react-error-html/issues/10))
+
 ## [0.3.0](https://github.com/christophehurpeau/react-error-html/compare/v0.2.2...v0.3.0) (2026-11-03)
 
 ### ⚠ BREAKING CHANGES
