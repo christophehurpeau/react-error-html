@@ -11,6 +11,8 @@
   <a href="https://npmjs.org/package/react-error-html"><img src="https://img.shields.io/npm/dw/react-error-html.svg?style=flat-square" alt="npm downloads"></a>
   <a href="https://npmjs.org/package/react-error-html"><img src="https://img.shields.io/node/v/react-error-html.svg?style=flat-square" alt="node version"></a>
   <a href="https://npmjs.org/package/react-error-html"><img src="https://img.shields.io/npm/types/react-error-html.svg?style=flat-square" alt="types"></a>
+  <a href="https://github.com/christophehurpeau/react-error-html/actions/workflows/reviewtools.yml"><img src="https://reviewtools.chapplications.com/api/badges/github/christophehurpeau/react-error-html/coverage.svg?project=react-error-html" alt="coverage"></a>
+  <a href="https://github.com/christophehurpeau/react-error-html/actions/workflows/reviewtools.yml"><img src="https://reviewtools.chapplications.com/api/badges/github/christophehurpeau/react-error-html/size.svg?project=react-error-html" alt="bundle size"></a>
 </p>
 
 ## Why ?
